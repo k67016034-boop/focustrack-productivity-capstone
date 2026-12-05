@@ -1,0 +1,13 @@
+id,title,description,category,priority,status,created_at,due_date,completed_at
+cap001,Review lecture notes,Consolidate the week's Python and data analysis notes,Study,Medium,Done,2026-12-01T09:00:00+00:00,2026-12-03,2026-12-03T16:10:00+00:00
+cap002,Finish capstone dashboard,Complete task filters and insights page,Study,High,In progress,2026-12-02T09:15:00+00:00,2026-12-08,
+cap003,Practice pandas grouping,Work through a short aggregation exercise,Study,Medium,Done,2026-12-02T10:00:00+00:00,2026-12-04,2026-12-04T14:30:00+00:00
+cap004,Prepare weekly team update,Summarize progress and blockers,Work,High,To do,2026-12-03T08:45:00+00:00,2026-12-04,
+cap005,Book annual checkup,Find a suitable appointment slot,Health,Low,Done,2026-12-03T11:00:00+00:00,2026-12-10,2026-12-05T09:20:00+00:00
+cap006,Organize project files,Archive drafts and clean up working folders,Personal,Low,In progress,2026-12-03T15:20:00+00:00,2026-12-11,
+cap007,Submit statistics worksheet,Check answers and upload the final worksheet,Study,High,Done,2026-12-04T08:30:00+00:00,2026-12-04,2026-12-04T17:45:00+00:00
+cap008,Plan next sprint,Turn feedback into a short prioritized backlog,Work,Medium,To do,2026-12-04T09:00:00+00:00,2026-12-09,
+cap009,Take an evening walk,Schedule a screen-free break,Health,Low,To do,2026-12-04T18:00:00+00:00,2026-12-06,
+cap010,Update portfolio summary,Write a concise description of recent work,Personal,Medium,Done,2026-12-05T08:00:00+00:00,2026-12-07,2026-12-05T10:15:00+00:00
+cap011,Read data visualization chapter,Make notes on chart selection and labeling,Study,Low,To do,2026-12-05T08:20:00+00:00,2026-12-12,
+cap012,Send project check-in,Share current milestone status,Work,Medium,In progress,2026-12-05T09:10:00+00:00,2026-12-04,
