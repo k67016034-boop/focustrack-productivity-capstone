@@ -1,0 +1,11 @@
+test_analytics_empty_and_overdue (test_productivity_tracker.TrackerTests.test_analytics_empty_and_overdue) ... ok
+test_completion_transition_sets_and_clears_timestamp (test_productivity_tracker.TrackerTests.test_completion_transition_sets_and_clears_timestamp) ... ok
+test_crud_persists_and_search_filters (test_productivity_tracker.TrackerTests.test_crud_persists_and_search_filters) ... ok
+test_included_sample_data_and_documented_metrics (test_productivity_tracker.TrackerTests.test_included_sample_data_and_documented_metrics) ... ok
+test_invalid_fields_and_boundary_inputs (test_productivity_tracker.TrackerTests.test_invalid_fields_and_boundary_inputs) ... ok
+test_search_delete_missing_id_and_csv_corruption (test_productivity_tracker.TrackerTests.test_search_delete_missing_id_and_csv_corruption) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.081s
+
+OK

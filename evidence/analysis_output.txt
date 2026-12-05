@@ -1,0 +1,12 @@
+FocusTrack sample analysis — reference date 2026-12-05
+Tasks tracked: 12
+Completed: 5
+Open: 7
+Completion rate: 41.7%
+Overdue open tasks: 2
+By status: To do=4, In progress=3, Done=5
+By category: Health=2, Personal=2, Study=5, Work=3
+Insights:
+- You have completed 41.7% of your 12 tracked tasks.
+- Review 2 overdue open task(s) and adjust priorities or due dates.
+- Study is your most represented category (5 task(s)).
